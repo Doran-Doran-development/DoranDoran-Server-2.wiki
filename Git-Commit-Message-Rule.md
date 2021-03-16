@@ -17,5 +17,5 @@
 
 - Example
 ```
-feat: Add token has middleware
+feat: Add token hash middleware
 ```
